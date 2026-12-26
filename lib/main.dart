@@ -5,6 +5,7 @@ import 'todo.dart' hide MyApps;
 import 'quiz.dart';
 import 'game.dart';
 import 'calculator.dart';
+import 'converter.dart';
 
 void main() {
   runApp(const MyApp());
@@ -34,6 +35,7 @@ class MainPage extends StatelessWidget {
       'Квиз': const QuizPage(),
       'Крестики-нолики': const GamePage(),
       'Калькулятор': const CalculatorPage(),
+      'Конвертер величин': const ConverterPage(),
     };
 
     return Scaffold(
